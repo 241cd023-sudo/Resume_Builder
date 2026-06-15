@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- FORM SECTION -->
+
+        <div class="form-section">
+
+            <h2>Resume Builder</h2>
+
+            <input type="text" id="name" placeholder="Full Name">
+
+            <input type="text" id="role" placeholder="Role">
+
+            <input type="email" id="email" placeholder="Email">
+
+            <input type="text" id="phone" placeholder="Phone Number">
+
+            <textarea id="about" placeholder="About You"></textarea>
+
+            <textarea id="skills" placeholder="Skills (Example: HTML, CSS, JavaScript)"></textarea>
+
+            <textarea id="education" placeholder="Education"></textarea>
+
+            <textarea id="project" placeholder="Projects"></textarea>
+
+            <textarea id="experience" placeholder="Experience"></textarea>
+
+            <button onclick="generateResume()">
+                Generate Resume
+            </button>
+
+            <button onclick="downloadPDF()">
+                Download PDF
+            </button>
+
+        </div>
+
+        <!-- RESUME SECTION -->
+
+        <div class="resume-section" id="resume">
+
+            <h1 id="r-name">Your Name</h1>
+
+            <h3 id="r-role">Your Role</h3>
+
+            <hr>
+
+            <p>
+                <strong>Email:</strong>
+                <span id="r-email"></span>
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                <span id="r-phone"></span>
+            </p>
+
+            <hr>
+
+            <h2>About Me</h2>
+            <p id="r-about"></p>
+
+            <h2>Skills</h2>
+            <p id="r-skills"></p>
+
+            <h2>Education</h2>
+            <p id="r-education"></p>
+
+            <h2>Projects</h2>
+            <p id="r-project"></p>
+
+            <h2>Experience</h2>
+            <p id="r-experience"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
